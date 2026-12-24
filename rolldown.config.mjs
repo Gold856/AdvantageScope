@@ -126,7 +126,7 @@ export default (cliArgs) => {
     // Main bundles (Electron)
     ...(!isLite
       ? [
-          bundle(["main/electron/main.ts"], true, false, [
+          bundle(["main/electron/app.ts"], true, false, [
             "electron",
             "fs",
             "jsonfile",
